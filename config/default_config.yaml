@@ -1,0 +1,33 @@
+# QuantLab Default Configuration
+# --------------------------------
+
+backtesting:
+  initial_capital: 100000.0
+  commission_bps: 10.0        # Brokerage commission in basis points
+  slippage_bps: 5.0           # Slippage in basis points
+  position_size: 1.0          # Fraction of capital to allocate (1.0 = fully invested)
+
+strategies:
+  moving_average:
+    short_window: 20
+    long_window: 50
+  mean_reversion:
+    lookback_period: 20
+    entry_threshold: -2.0
+    exit_threshold: 0.0
+
+data:
+  required_columns:
+    - Date
+    - Open
+    - High
+    - Low
+    - Close
+    - Volume
+  optional_columns:
+    - Adj Close
+  date_format: null           # Auto-detect if null
+
+analytics:
+  risk_free_rate: 0.0         # Annual risk-free rate for Sharpe/Sortino
+  trading_days_per_year: 252

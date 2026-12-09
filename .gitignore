@@ -1,0 +1,21 @@
+# QuantLab ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+*.log
+.pytest_cache/
+.ruff_cache/
+data/processed/*
+reports/*
+!data/processed/.gitkeep
+!reports/.gitkeep
+.streamlit/
